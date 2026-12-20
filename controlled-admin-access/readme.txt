@@ -1,65 +1,82 @@
 === Controlled Admin Access ===
 Contributors: waseem_senjer, wprubyplugins
-Donate link: https://wpruby.com
-Tags: access, access manager, capability, role, user
+Donate link: https://wpruby.com/plugin/controlled-admin-access-pro/?utm_source=caa-lite&utm_medium=donatelink&utm_campaign=freetopro
+Tags: admin access, temporary access, restrict admin, access manager, user role
 Requires at least: 5.0
-Tested up to: 7.1
+Tested up to: 7.2
 Stable tag: 3.0.0
 Requires PHP: 7.0
 License: GPLv2 or later
 License URI: http://www.gnu.org/licenses/gpl-2.0.html
 
-Give a temporarily limited admin access to themes designers, plugins developers and support agents.
+Give developers and support agents temporary, limited admin access. Hide admin pages, set an expiry date and disable the account when the job is done.
 
 == Description ==
 
-Give a temporary limited admin. access to themes designers, plugins developers and support agents.
+Developers, designers and support agents often ask for admin access to fix something on your site. Controlled Admin Access lets you create an administrator account that can only reach the admin pages you choose, for as long as you choose. When the work is done, disable the account and keep it for next time.
 
-The plugin is simple and clean, it helps the administrator to create a user with a temporary access and choose which pages in your admin area which you don't want the user to access. send the details to the user and when he finished his task, you can easily deactivate the account and activate it later.
+= Features =
 
-* [Upgrade to Pro Now](https://wpruby.com/plugin/controlled-admin-access-pro?utm_source=lite&utm_medium=readme&utm_campaign=freetopro "Upgrade to Controlled Admin Access Pro")
-* [Documentation](https://wpruby.com/knowledgebase_category/controlled-admin-access-pro/ "Documentation ")
+* **Menu filter:** choose which admin menu pages and sub pages the account can't use. They are hidden from the menu and blocked if the user opens the page directly.
+* **Expiration time:** set when the account expires. After that it can no longer log in to the dashboard. You can extend or change the expiry at any time.
+* **Hide the admin bar** for the restricted account, on the front end and in the dashboard.
+* **Disable and re-enable access:** block the account from logging in while keeping its details, so you can turn it back on later.
+* **Redirect after login** to the page the user needs to work on.
+* A modern admin screen with confirmation before deleting or resetting accounts, keyboard and screen reader support, and a layout that works on tablets and phones.
 
+= Need more? Controlled Admin Access Pro =
 
-## Features
+[Controlled Admin Access Pro](https://wpruby.com/plugin/controlled-admin-access-pro/?utm_source=caa-lite&utm_medium=readme&utm_campaign=freetopro&utm_content=pro) adds:
 
-### Menu Filter
-The plugin will allow you to select admin menu items that you want to restrict for the created admin. Not only the plugin will hide the menu item from the admin but it also will block the page if they access it in some other way.
+* **Plugin settings tabs:** give access to a plugin's settings but hide specific tabs, for example WooCommerce settings without the Payments tab. Supports WooCommerce, Easy Digital Downloads and BuddyPress.
+* **Password-free login:** send the user a secure login link instead of a password, and optionally turn off password login and password resets for restricted accounts.
+* **Activity log:** see what restricted admins did, across more than 20 actions such as activating or deleting plugins, switching themes, exporting data, publishing or deleting posts and uploading files.
+* **Remote logout:** sign a restricted admin out of every device at once.
 
-### Expiration Time
-You may don’t want to give access indefinitely, the plugin allows you to set an expiration time for the restricted admin account. After the account expires, the account will no longer be able to login into the admin dashboard. Moreover, you can always extend the expiry time or change it.
+= Links =
 
-### Hide Admin Bar
-WordPress offers an admin bar to provide quick access to some pages or to perform some actions. Using the plugin, you can hide the admin bar links at the top of the page will be hidden in both the frontend and admin areas.
+* [Upgrade to Pro](https://wpruby.com/plugin/controlled-admin-access-pro/?utm_source=caa-lite&utm_medium=readme&utm_campaign=freetopro "Upgrade to Controlled Admin Access Pro")
+* [Documentation](https://wpruby.com/knowledgebase_category/controlled-admin-access-pro/?utm_source=caa-lite&utm_medium=readme&utm_campaign=freetopro "Documentation")
 
-### Disable Access
-You can always disable the restricted admin account at any time. For example, if you gave a developer access to fix a bug or install a theme, when they finish the task you can disable their account. This will block login in using the account but it will retain the account’s information in case you wanted to give them access in the future.
-
-## Pro Features
-### Plugins Internal Pages
-Take more control and restrict access to plugins’ internal pages. For example, you would like to give access to the WooCommerce Settings page, but you do not want the account to see the Payments Gateways tab. Currently, the plugin supports WooCommerce, Easy Digital Downloads and BuddyPress. In the future, we will add support for more plugins.
-
-### No Password Login
-Add some convenience when sending access to the user, you can generate a secure login URL for the user, and the user will use the link to login into the dashboard without the need for a password. You can also disable login by a password for restricted admins, this will restrict the admin from login in using a password or sending a reset password email.
-
-### Activity Log
-Keep track of what restricted admins have done while logged in, the plugin will log more than 20 actions such as activating/deactivating/deleting a plugin, switching a theme, deleting a theme, exporting data, publishing/deleting a post and uploading a file.
-
-### Remote Logout
-At any given time, you can force logging out any restricted admin if you no longer need them logged in the admin dashboard. This action will log them out on all logged-in devices and locations.
-
+For help with the free version, open a thread in the support forum here on WordPress.org.
 
 == Installation ==
 
-1. Upload `controlled-admin-access` folder to the `/wp-content/plugins/` directory
-2. Activate the plugin through the 'Plugins' menu in WordPress
-3. In the dashboard, click on `Users` then `Controlled Admin Access`
+1. Upload the `controlled-admin-access` folder to the `/wp-content/plugins/` directory, or install it from Plugins → Add New.
+2. Activate the plugin through the 'Plugins' menu in WordPress.
+3. In the dashboard, go to `Users` → `Controlled Admin Access` and create your first restricted administrator.
 
 == Screenshots ==
 
 1. Add User Page
 2. Manage Users Page
 3. Settings Page
+
+== Frequently Asked Questions ==
+
+= Who is this plugin for? =
+
+Site owners who need to give someone else admin access for a limited job, such as a developer fixing a bug, a designer changing the theme or a plugin's support agent, without handing over the whole site.
+
+= What can a restricted administrator not do? =
+
+They can't open the admin pages you restricted. Restricted pages are hidden from the menu and blocked if the user goes to the URL directly.
+
+= What happens when the account expires? =
+
+The account can no longer log in to the dashboard. Its details are kept, so you can extend the expiry and let the same user back in.
+
+= Is the account deleted when I disable it? =
+
+No. Disabling blocks the login but keeps the account, so you can enable it again later.
+
+= Can I see what the restricted administrator did? =
+
+With Pro. The activity log records more than 20 types of action, including plugin and theme changes, exports, published or deleted posts and file uploads.
+
+= Can the user log in without a password? =
+
+With Pro. You can send a secure login link instead of a password, and turn off password login for restricted accounts.
 
 == Changelog ==
 
